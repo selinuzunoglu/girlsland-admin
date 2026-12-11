@@ -120223,18 +120223,22 @@ A.aJK.prototype={
 $0(){return this.a.ayv(this.b)},
 $S:0}
 A.aJL.prototype={
-$1(a){var s,r,q=null,p=A.b1(12),o=A.jK(B.aC,1),n=a.h(0,"reason")
-n=n==null?q:J.ds(n)
-if(n==null)n="\u2014"
-n=A.w(n,q,q,q,A.au(q,q,B.I,q,q,q,q,q,q,q,q,q,q,q,B.aA,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)
+$1(a){var s,r,q,p=null,o=A.b1(12),n=A.jK(B.aC,1),m=a.h(0,"reason")
+m=m==null?p:J.ds(m)
+if(m==null)m="\u2014"
+m=A.w(m,p,p,p,A.au(p,p,B.I,p,p,p,p,p,p,p,p,p,p,p,B.aA,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
 s=a.h(0,"reporter_name")
-n=A.b([n,A.w("Bildiren: "+A.h(s==null?"\u2014":s),q,q,q,A.au(q,q,B.y,q,q,q,q,q,q,q,q,12,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q)],t.p)
-if(a.h(0,"details")!=null)n.push(A.w(A.h(a.h(0,"details")),q,q,q,A.au(q,q,B.y,q,q,q,q,q,q,q,q,12,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
-s=A.h(a.h(0,"status"))
-r=a.h(0,"created_at")
-r=r==null?q:J.ds(r)
-n.push(A.w(s+" \xb7 "+this.a.pN(A.dY(r==null?"":r)),q,q,q,A.au(q,q,B.y,q,q,q,q,q,q,q,q,11,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q,q))
-return A.bb(q,A.aw(n,B.M,B.f,B.j,0,B.q),B.p,q,q,new A.bp(B.k,q,o,p,q,q,B.V),q,q,q,new A.Q(0,0,0,8),new A.Q(12,12,12,12),q,q,q)},
+m=A.b([m,A.w("Bildiren: "+A.h(s==null?"\u2014":s),p,p,p,A.au(p,p,B.y,p,p,p,p,p,p,p,p,12,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],t.p)
+if(a.h(0,"details")!=null)m.push(A.w(A.h(a.h(0,"details")),p,p,p,A.au(p,p,B.y,p,p,p,p,p,p,p,p,12,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p))
+r=A.h(a.h(0,"status"))
+A:{if("open"===r){s="A\xe7\u0131k"
+break A}if("reviewed"===r){s="\u0130ncelendi"
+break A}if("dismissed"===r){s="Reddedildi"
+break A}s=r
+break A}q=a.h(0,"created_at")
+q=q==null?p:J.ds(q)
+m.push(A.w(s+" \xb7 "+this.a.pN(A.dY(q==null?"":q)),p,p,p,A.au(p,p,B.y,p,p,p,p,p,p,p,p,11,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p))
+return A.bb(p,A.aw(m,B.M,B.f,B.j,0,B.q),B.p,p,p,new A.bp(B.k,p,n,o,p,p,B.V),p,p,p,new A.Q(0,0,0,8),new A.Q(12,12,12,12),p,p,p)},
 $S:678}
 A.aJM.prototype={
 $0(){return this.a.rN("approve")},
