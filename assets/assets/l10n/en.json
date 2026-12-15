@@ -1620,7 +1620,7 @@
   "Kitap & Film": "Books & Movies",
   "Alışveriş": "Shopping",
   "Eğitim & Kariyer": "Education & Career",
-  "Diğer": "Other",
+  "Diğer": "More",
   "Hayalindeki arkadaşlık": "Your dream friendship",
   "Nasıl bir arkadaşlık arıyorsun?": "What kind of friendship are you looking for?",
   "Bir yakın kız arkadaş": "A close girlfriend",
@@ -1947,5 +1947,16 @@
   "Okuman gereken metinler ({n})": "Texts to read ({n})",
   "{i}/{n} · {title}": "{i}/{n} · {title}",
   "Hesabın askıya alındı": "Your account has been suspended",
-  "Girlsland yönetimi hesabını geçici olarak askıya aldı. Nedeni sana bildirim olarak gönderildi. Bir yanlışlık olduğunu düşünüyorsan admin@girlsland.com.tr adresine yazabilirsin.": "The Girlsland team has temporarily suspended your account. The reason was sent to you as a notification. If you think this is a mistake, write to admin@girlsland.com.tr."
+  "Girlsland yönetimi hesabını geçici olarak askıya aldı. Nedeni sana bildirim olarak gönderildi. Bir yanlışlık olduğunu düşünüyorsan admin@girlsland.com.tr adresine yazabilirsin.": "The Girlsland team has temporarily suspended your account. The reason was sent to you as a notification. If you think this is a mistake, write to admin@girlsland.com.tr.",
+  "Yeni mail için {s} saniye beklemen gerekiyor.": "Please wait {s} seconds before requesting a new email.",
+  "Kısa süre önce mail gönderdik. Biraz bekleyip tekrar dene.": "We just sent you an email. Please wait a moment and try again.",
+  "Tekrar gönder ({s} sn)": "Resend ({s}s)",
+  "Google kimlik bilgisi alınamadı": "Could not get Google credentials",
+  "Arkadaşlıktan çıkar": "Remove friend",
+  "{name} bağlantılarından çıkarılsın mı? Sohbet geçmişiniz silinmez. Birbirinizi Keşfet'te yeniden görebilirsiniz.": "Remove {name} from your connections? Your chat history stays. You may see each other in Discover again.",
+  "Çıkar": "Remove",
+  "Arkadaşlıktan çıkarılamadı. Tekrar dene.": "Couldn't remove friend. Try again.",
+  "{name} bağlantılarından çıkarıldı": "{name} was removed from your connections",
+  "Fotoğrafı ayarla": "Adjust photo",
+  "Bitti": "Done"
 }
