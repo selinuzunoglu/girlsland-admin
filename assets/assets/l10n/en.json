@@ -626,7 +626,7 @@
   "TANIŞ": "MEET",
   "EĞLEN": "HAVE FUN",
   "Hesabını doğrulamak için ": "To verify your account, we sent a verification link to ",
-  " adresine bir doğrulama bağlantısı gönderdik.\n\nMaildeki butona tıkladıktan sonra bu ekran otomatik olarak geçecek.": ".\n\nOnce you tap the button in the email, this screen will continue automatically.",
+  " adresine bir doğrulama bağlantısı gönderdik.\n\nMaildeki butona dokunup e-postanı onayladıktan sonra buraya dönüp giriş yap.": ".\n\nOnce you tap the button in the email to confirm it, come back here and log in.",
   "Mail tekrar gönderildi!": "Email sent again!",
   "Doğrulama mailini tekrar gönder": "Resend verification email",
   "Şifremi Unuttum": "Forgot Password",
@@ -1943,5 +1943,7 @@
   "Bu hafta seni gizlice mutlu eden ne oldu?": "What secretly made you happy this week?",
   "Bir arkadaşlığı bitirdiğin ama nedenini anlatmadığın oldu mu?": "Have you ever ended a friendship without saying why?",
   "💭 Girlsland soruyor": "💭 Girlsland asks",
-  "Cevapla": "Answer"
+  "Cevapla": "Answer",
+  "Okuman gereken metinler ({n})": "Texts to read ({n})",
+  "{i}/{n} · {title}": "{i}/{n} · {title}"
 }
