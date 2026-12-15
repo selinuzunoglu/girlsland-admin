@@ -1945,5 +1945,7 @@
   "💭 Girlsland soruyor": "💭 Girlsland asks",
   "Cevapla": "Answer",
   "Okuman gereken metinler ({n})": "Texts to read ({n})",
-  "{i}/{n} · {title}": "{i}/{n} · {title}"
+  "{i}/{n} · {title}": "{i}/{n} · {title}",
+  "Hesabın askıya alındı": "Your account has been suspended",
+  "Girlsland yönetimi hesabını geçici olarak askıya aldı. Nedeni sana bildirim olarak gönderildi. Bir yanlışlık olduğunu düşünüyorsan admin@girlsland.com.tr adresine yazabilirsin.": "The Girlsland team has temporarily suspended your account. The reason was sent to you as a notification. If you think this is a mistake, write to admin@girlsland.com.tr."
 }
